@@ -1,0 +1,287 @@
+# 💱 Cotação de Moedas em Tempo Real — Projeto Python (Versões 1, Gabarito e 2)
+
+Aplicativo em Python com interface gráfica que mostra a cotação atual do **Dólar, Euro e Bitcoin em Real (BRL)** usando uma API de cotações em tempo real.
+
+Este projeto possui **3 versões**:
+
+* `codigo_incial.py` → versão inicial (base do aprendizado)
+* `gabarito.py` → versão completa (referência correta)
+* `app_v2.py` → versão melhorada com interface moderna e atualização automática
+
+---
+
+# 📌 Funcionalidades
+
+✔ Interface gráfica com Tkinter
+✔ Consumo de API em tempo real
+✔ Atualização manual e automática (V2)
+✔ Tratamento de erro (V2)
+✔ Ambiente virtual isolado (venv)
+✔ Preparado para gerar executável (.exe)
+
+---
+
+# 🧠 Tecnologias utilizadas
+
+* Python 3.x
+* Tkinter
+* Requests
+* API AwesomeAPI
+* PyInstaller
+
+---
+
+# 📁 Estrutura do projeto
+
+```id="yyzid0"
+tela-em-python
+│
+├── venv
+├── codigo_incial.py
+├── gabarito.py
+├── app_v2.py
+├── requirements.txt
+└── README.md
+```
+
+---
+
+# ⚙️ Instalação (PASSO A PASSO)
+
+## 1. Abrir o terminal
+
+Abra o PowerShell ou terminal do VS Code.
+
+---
+
+## 2. Entrar na pasta do projeto
+
+```id="zcf9my"
+cd C:\Users\aless\Desktop\tela-em-python
+```
+
+---
+
+## 3. Ativar o ambiente virtual
+
+```id="6is8w7"
+venv\Scripts\activate
+```
+
+Se aparecer:
+
+```id="bhrl9c"
+(venv) PS C:\Users\aless\Desktop\tela-em-python>
+```
+
+Está correto.
+
+---
+
+## 4. Instalar dependências
+
+```id="7pjfg5"
+pip install -r requirements.txt
+```
+
+ou
+
+```id="he6ekn"
+pip install requests
+```
+
+---
+
+# ▶ Executar o projeto (TODAS AS VERSÕES)
+
+## ✅ Executar versão inicial
+
+```id="jtyh2v"
+python codigo_incial.py
+```
+
+Esta versão mostra as cotações diretamente.
+
+---
+
+## ✅ Executar versão gabarito (versão completa)
+
+```id="j0qjlm"
+python gabarito.py
+```
+
+Esta é a versão correta e completa do exercício.
+
+---
+
+## ✅ Executar versão 2 (versão melhorada)
+
+```id="gh82y3"
+python app_v2.py
+```
+
+Esta versão possui:
+
+* Interface moderna
+* Atualização automática
+* Melhor tratamento de erro
+
+---
+
+# 🖥 Como usar o programa
+
+1. Abra o programa
+2. Clique no botão **Buscar cotações** ou **Atualizar Agora**
+3. Veja os valores atualizados
+
+Exemplo:
+
+```id="6zjggq"
+Dólar: R$ 5.17
+Euro: R$ 6.11
+Bitcoin: R$ 355,684.00
+```
+
+---
+
+# 🔄 Atualização automática (Versão 2)
+
+Atualiza automaticamente a cada 10 segundos usando:
+
+```id="oupy28"
+janela.after(10000, atualizar_automaticamente)
+```
+
+---
+
+# 📦 Gerar executável (.exe)
+
+## 1. Ativar o ambiente virtual
+
+```id="d4v1kg"
+venv\Scripts\activate
+```
+
+---
+
+## 2. Instalar PyInstaller
+
+```id="k0bt3v"
+pip install pyinstaller
+```
+
+---
+
+## 3. Gerar executável
+
+```id="pxj58d"
+pyinstaller --onefile --windowed app_v2.py
+```
+
+---
+
+## 4. Local do executável
+
+```id="2xkjj9"
+tela-em-python\dist\app_v2.exe
+```
+
+---
+
+# 📄 requirements.txt
+
+Gerar:
+
+```id="d11pc0"
+pip freeze > requirements.txt
+```
+
+Instalar:
+
+```id="3f8aqt"
+pip install -r requirements.txt
+```
+
+---
+
+# ▶ Entrar e sair do ambiente virtual
+
+## Entrar:
+
+```id="g0is17"
+venv\Scripts\activate
+```
+
+## Sair:
+
+```id="k0b3h0"
+deactivate
+```
+
+---
+
+# ❗ Solução de problemas
+
+## Ver arquivos do projeto
+
+```id="eh9ebp"
+dir
+```
+
+---
+
+## Se requests não estiver instalado
+
+```id="f3wbqg"
+pip install requests
+```
+
+---
+
+## Se ambiente virtual não estiver ativado
+
+```id="26kh1h"
+venv\Scripts\activate
+```
+
+---
+
+# 🚀 Melhorias da Versão 2
+
+✔ Interface moderna
+✔ Atualização automática
+✔ Código mais organizado
+✔ Tratamento de erro
+✔ Preparado para executável
+
+---
+
+# 📈 Futuras melhorias
+
+* Gráfico das moedas
+* Histórico de cotações
+* Exportar para Excel
+* Tema escuro/claro
+
+---
+
+# 👩‍💻 Autora
+
+Projeto desenvolvido por Alessandra Cardozo
+Projeto educacional em Python para aprendizado de:
+
+* Consumo de API
+* Interface gráfica
+* Estrutura de projeto Python
+
+---
+
+# ✅ Status
+
+✔ Funcional
+✔ Estável
+✔ Pronto para uso
+✔ Pronto para executável
+✔ Projeto estruturado corretamente
+
+---
